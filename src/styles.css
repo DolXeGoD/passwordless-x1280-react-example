@@ -1,0 +1,317 @@
+/* ============================================
+   공통 스타일
+   ============================================ */
+
+/* 페이지 컨테이너 - 화면 중앙 정렬 */
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f5;
+}
+
+/* 카드 - 흰색 박스 */
+.card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.card-center {
+  text-align: center;
+}
+
+/* 제목 */
+.title {
+  margin: 0 0 24px 0;
+  text-align: center;
+  color: #333;
+}
+
+/* 설명 텍스트 */
+.text {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* ============================================
+   폼 스타일
+   ============================================ */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 입력 필드 그룹 */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 라벨 */
+.label {
+  font-size: 14px;
+  color: #555;
+}
+
+/* 입력 필드 */
+.input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* ============================================
+   버튼 스타일
+   ============================================ */
+
+/* 버튼 공통 */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 기본 버튼 (파란색) */
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+/* 성공 버튼 (초록색) */
+.btn-success {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-success:hover:not(:disabled) {
+  background-color: #1e7e34;
+}
+
+/* 보조 버튼 (회색) */
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #545b62;
+}
+
+/* 위험 버튼 (빨간색) */
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #bd2130;
+}
+
+/* 버튼 그룹 - 세로 배치 */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ============================================
+   메시지 스타일
+   ============================================ */
+
+/* 에러 메시지 */
+.error-message {
+  background-color: #ffe6e6;
+  color: #cc0000;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+/* 정보 메시지 */
+.info-message {
+  background-color: #e6f3ff;
+  color: #0066cc;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ============================================
+   탭 스타일
+   ============================================ */
+
+.tabs {
+  display: flex;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  border-bottom: 2px solid transparent;
+}
+
+.tab:hover {
+  color: #007bff;
+}
+
+.tab.active {
+  color: #007bff;
+  border-bottom-color: #007bff;
+}
+
+.tab:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* ============================================
+   링크 스타일
+   ============================================ */
+
+.link-text {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
+
+.link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   모달 스타일
+   ============================================ */
+
+/* 모달 배경 (어두운 오버레이) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* 모달 내용 */
+.modal {
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+
+/* 모달 닫기 버튼 */
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+}
+
+.modal-close:hover {
+  color: #333;
+}
+
+/* 모달 제목 */
+.modal-title {
+  margin: 0 0 12px 0;
+  color: #333;
+}
+
+/* 모달 설명 */
+.modal-description {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+/* ============================================
+   QR 코드 스타일
+   ============================================ */
+
+.qr-container {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.qr-image {
+  width: 200px;
+  height: 200px;
+}
+
+/* 타이머 */
+.timer {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.timer-value {
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* 힌트 텍스트 */
+.hint {
+  font-size: 14px;
+  color: #999;
+  margin: 0;
+}
